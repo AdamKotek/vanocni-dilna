@@ -17,7 +17,7 @@
                     darky.Add(nacteniDarku);
                 
             }
-
+            Console.WriteLine("Tohle jsou vsechny darky: ");
             foreach (string s in darky)
             {
                 Console.WriteLine(s);
