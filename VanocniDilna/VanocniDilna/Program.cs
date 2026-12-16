@@ -11,15 +11,20 @@
 
             while (nacteniDarku.Length != 0)
             {
-                Console.WriteLine(" Co nadeli jezisek k vanocum: ");
-                nacteniDarku = Console.ReadLine();
-                darky.Add(nacteniDarku);
+                
+                    Console.WriteLine(" Co nadeli jezisek k vanocum: ");
+                    nacteniDarku = Console.ReadLine();
+                    darky.Add(nacteniDarku);
+                
             }
 
             foreach (string s in darky)
             {
                 Console.WriteLine(s);
             }
+
+            Console.WriteLine(darky.Count-1);
+            Console.ReadLine();
 
         }
     }
