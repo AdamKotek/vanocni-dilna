@@ -25,6 +25,7 @@
 
             Console.WriteLine(darky.Count-1);
             Console.ReadLine();
+            Console.WriteLine("Vesele vanoce!!");
 
         }
     }
