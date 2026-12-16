@@ -15,6 +15,12 @@
                 nacteniDarku = Console.ReadLine();
                 darky.Add(nacteniDarku);
             }
+
+            foreach (string s in darky)
+            {
+                Console.WriteLine(s);
+            }
+
         }
     }
 }
