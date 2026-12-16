@@ -6,6 +6,15 @@
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
             Console.WriteLine("Veselé Vánoce!");
+            string nacteniDarku = "neco";
+            List<string> darky = new List<string>();
+
+            while (nacteniDarku.Length != 0)
+            {
+                Console.WriteLine(" Co nadeli jezisek k vanocum: ");
+                nacteniDarku = Console.ReadLine();
+                darky.Add(nacteniDarku);
+            }
         }
     }
 }
